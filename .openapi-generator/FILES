@@ -123,6 +123,7 @@ docs/OAuth2RequestHandlerResponse.md
 docs/Oauth2Api.md
 docs/Oauth2ClientList.md
 docs/Oauth2ClientListAllOf.md
+docs/OneOfFormInputAttributesFormAnchorAttributesFormButtonAttributesFormTextAttributes.md
 docs/PatchOP.md
 docs/PatchRequest.md
 docs/PatchesList.md
@@ -252,6 +253,7 @@ model_o_auth2_request_denied_error.go
 model_o_auth2_request_handler_response.go
 model_oauth2_client_list.go
 model_oauth2_client_list_all_of.go
+model_one_of_form_input_attributes_form_anchor_attributes_form_button_attributes_form_text_attributes.go
 model_patch_op.go
 model_patch_request.go
 model_patches_list.go
