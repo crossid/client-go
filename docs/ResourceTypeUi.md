@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Edit** | Pointer to **[]string** |  | [optional] 
+**Order** | Pointer to **[]string** |  | [optional] 
 **Overview** | Pointer to **[]string** |  | [optional] 
 **Rules** | Pointer to **[]string** |  | [optional] 
 
@@ -51,6 +52,31 @@ SetEdit sets Edit field to given value.
 `func (o *ResourceTypeUi) HasEdit() bool`
 
 HasEdit returns a boolean if a field has been set.
+
+### GetOrder
+
+`func (o *ResourceTypeUi) GetOrder() []string`
+
+GetOrder returns the Order field if non-nil, zero value otherwise.
+
+### GetOrderOk
+
+`func (o *ResourceTypeUi) GetOrderOk() (*[]string, bool)`
+
+GetOrderOk returns a tuple with the Order field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetOrder
+
+`func (o *ResourceTypeUi) SetOrder(v []string)`
+
+SetOrder sets Order field to given value.
+
+### HasOrder
+
+`func (o *ResourceTypeUi) HasOrder() bool`
+
+HasOrder returns a boolean if a field has been set.
 
 ### GetOverview
 

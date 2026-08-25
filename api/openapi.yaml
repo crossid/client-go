@@ -9491,6 +9491,8 @@ components:
           items:
             $ref: '#/components/schemas/ResourceType_schemaExtensions'
           type: array
+        skipImport:
+          type: boolean
         toApp:
           type: string
         toStore:
@@ -10394,11 +10396,18 @@ components:
         edit:
         - edit
         - edit
+        order:
+        - order
+        - order
         rules:
         - rules
         - rules
       properties:
         edit:
+          items:
+            type: string
+          type: array
+        order:
           items:
             type: string
           type: array

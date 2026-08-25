@@ -18,6 +18,7 @@ import (
 // ResourceTypeUi struct for ResourceTypeUi
 type ResourceTypeUi struct {
 	Edit *[]string `json:"edit,omitempty"`
+	Order *[]string `json:"order,omitempty"`
 	Overview *[]string `json:"overview,omitempty"`
 	Rules *[]string `json:"rules,omitempty"`
 }
@@ -69,6 +70,38 @@ func (o *ResourceTypeUi) HasEdit() bool {
 // SetEdit gets a reference to the given []string and assigns it to the Edit field.
 func (o *ResourceTypeUi) SetEdit(v []string) {
 	o.Edit = &v
+}
+
+// GetOrder returns the Order field value if set, zero value otherwise.
+func (o *ResourceTypeUi) GetOrder() []string {
+	if o == nil || o.Order == nil {
+		var ret []string
+		return ret
+	}
+	return *o.Order
+}
+
+// GetOrderOk returns a tuple with the Order field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *ResourceTypeUi) GetOrderOk() (*[]string, bool) {
+	if o == nil || o.Order == nil {
+		return nil, false
+	}
+	return o.Order, true
+}
+
+// HasOrder returns a boolean if a field has been set.
+func (o *ResourceTypeUi) HasOrder() bool {
+	if o != nil && o.Order != nil {
+		return true
+	}
+
+	return false
+}
+
+// SetOrder gets a reference to the given []string and assigns it to the Order field.
+func (o *ResourceTypeUi) SetOrder(v []string) {
+	o.Order = &v
 }
 
 // GetOverview returns the Overview field value if set, zero value otherwise.
@@ -139,6 +172,9 @@ func (o ResourceTypeUi) MarshalJSON() ([]byte, error) {
 	toSerialize := map[string]interface{}{}
 	if o.Edit != nil {
 		toSerialize["edit"] = o.Edit
+	}
+	if o.Order != nil {
+		toSerialize["order"] = o.Order
 	}
 	if o.Overview != nil {
 		toSerialize["overview"] = o.Overview

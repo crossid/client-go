@@ -14,6 +14,7 @@ Name | Type | Description | Notes
 **Schema** | Pointer to **string** |  | [optional] 
 **SchemaExtensions** | Pointer to [**[]ResourceTypeSchemaExtensions**](ResourceTypeSchemaExtensions.md) |  | [optional] 
 **SchemaInterfaces** | Pointer to [**[]ResourceTypeSchemaExtensions**](ResourceTypeSchemaExtensions.md) |  | [optional] 
+**SkipImport** | Pointer to **bool** |  | [optional] 
 **ToApp** | Pointer to **string** |  | [optional] 
 **ToStore** | Pointer to **string** |  | [optional] 
 **Ui** | Pointer to [**ResourceTypeUi**](ResourceType_ui.md) |  | [optional] 
@@ -286,6 +287,31 @@ SetSchemaInterfaces sets SchemaInterfaces field to given value.
 `func (o *ResourceType) HasSchemaInterfaces() bool`
 
 HasSchemaInterfaces returns a boolean if a field has been set.
+
+### GetSkipImport
+
+`func (o *ResourceType) GetSkipImport() bool`
+
+GetSkipImport returns the SkipImport field if non-nil, zero value otherwise.
+
+### GetSkipImportOk
+
+`func (o *ResourceType) GetSkipImportOk() (*bool, bool)`
+
+GetSkipImportOk returns a tuple with the SkipImport field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSkipImport
+
+`func (o *ResourceType) SetSkipImport(v bool)`
+
+SetSkipImport sets SkipImport field to given value.
+
+### HasSkipImport
+
+`func (o *ResourceType) HasSkipImport() bool`
+
+HasSkipImport returns a boolean if a field has been set.
 
 ### GetToApp
 

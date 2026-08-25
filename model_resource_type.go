@@ -27,6 +27,7 @@ type ResourceType struct {
 	Schema *string `json:"schema,omitempty"`
 	SchemaExtensions *[]ResourceTypeSchemaExtensions `json:"schemaExtensions,omitempty"`
 	SchemaInterfaces *[]ResourceTypeSchemaExtensions `json:"schemaInterfaces,omitempty"`
+	SkipImport *bool `json:"skipImport,omitempty"`
 	ToApp *string `json:"toApp,omitempty"`
 	ToStore *string `json:"toStore,omitempty"`
 	Ui *ResourceTypeUi `json:"ui,omitempty"`
@@ -369,6 +370,38 @@ func (o *ResourceType) SetSchemaInterfaces(v []ResourceTypeSchemaExtensions) {
 	o.SchemaInterfaces = &v
 }
 
+// GetSkipImport returns the SkipImport field value if set, zero value otherwise.
+func (o *ResourceType) GetSkipImport() bool {
+	if o == nil || o.SkipImport == nil {
+		var ret bool
+		return ret
+	}
+	return *o.SkipImport
+}
+
+// GetSkipImportOk returns a tuple with the SkipImport field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *ResourceType) GetSkipImportOk() (*bool, bool) {
+	if o == nil || o.SkipImport == nil {
+		return nil, false
+	}
+	return o.SkipImport, true
+}
+
+// HasSkipImport returns a boolean if a field has been set.
+func (o *ResourceType) HasSkipImport() bool {
+	if o != nil && o.SkipImport != nil {
+		return true
+	}
+
+	return false
+}
+
+// SetSkipImport gets a reference to the given bool and assigns it to the SkipImport field.
+func (o *ResourceType) SetSkipImport(v bool) {
+	o.SkipImport = &v
+}
+
 // GetToApp returns the ToApp field value if set, zero value otherwise.
 func (o *ResourceType) GetToApp() string {
 	if o == nil || o.ToApp == nil {
@@ -496,6 +529,9 @@ func (o ResourceType) MarshalJSON() ([]byte, error) {
 	}
 	if o.SchemaInterfaces != nil {
 		toSerialize["schemaInterfaces"] = o.SchemaInterfaces
+	}
+	if o.SkipImport != nil {
+		toSerialize["skipImport"] = o.SkipImport
 	}
 	if o.ToApp != nil {
 		toSerialize["toApp"] = o.ToApp
